@@ -1,8 +1,13 @@
 # Leetcode-Club-Fall-2026-Gamejam
 here are the submissions for the Leetcode club Fall 2026 Gamejam!  Thank you to everyone who participated and huge congrats to those who submitted!  Below is information on how your games were judged and links to the games themselves.
 
-Eli: https://www.greenfoot.org/scenarios/36947
-Raina: https://drive.proton.me/urls/ETEJG652Y8#W3PzAN7ujAaP
+## Submissions
+
+Eli: https://www.greenfoot.org/scenarios/36947 (browser game)
+
+Raina: https://drive.proton.me/urls/ETEJG652Y8#W3PzAN7ujAaP (compile in godot)
+
+Ryan: 
 
 ## Leetcode Club Gamejam – Judging Information Sheet
 
