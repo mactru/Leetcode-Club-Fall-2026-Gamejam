@@ -7,7 +7,7 @@ Eli: https://www.greenfoot.org/scenarios/36947 (browser game)
 
 Raina: https://drive.proton.me/urls/ETEJG652Y8#W3PzAN7ujAaP (compile in godot)
 
-Ryan: 
+Ryan: https://drive.proton.me/urls/Q9554C9Y28#xBQ3ILonaSQ5 (visual studio)
 
 ## Leetcode Club Gamejam – Judging Information Sheet
 
